@@ -1,0 +1,8 @@
+{
+  "name": "photon-grid",
+  "version": "2.1.0",
+  "description": "Photon-based grid computing framework",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "test": "node src/test.js" },
+  "dependencies": { "express": "^4.18.2" }
+}
